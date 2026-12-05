@@ -1,0 +1,465 @@
+{
+  "version": "2.0.0",
+  "scope": "maintenance templates; no runtime authorization",
+  "components": [
+    {
+      "id": "native-article",
+      "title": "原创文章免费/已授权",
+      "path": "layout/native-article.html",
+      "container": "body.ioa-page",
+      "owner": "original-writing/reader.php::render_article",
+      "styles": [
+        "styles/reader.css"
+      ],
+      "states": [
+        "full",
+        "free"
+      ],
+      "contract": "Original can_read在渲染前授权；ORIGINAL_ID_ATTR为原生post:ID。受审互动使用原body过滤器，不直接信任新HTML。",
+      "bindings": [
+        "ACCESS_LABEL_TEXT",
+        "AUTHORIZED_BODY_HTML",
+        "DATE_TEXT",
+        "ORIGINAL_ID_ATTR",
+        "TITLE_TEXT"
+      ]
+    },
+    {
+      "id": "native-locked",
+      "title": "原创付费未授权",
+      "path": "layout/native-locked.html",
+      "container": "body.ioa-page",
+      "owner": "original-writing/reader.php::render_article",
+      "styles": [
+        "styles/reader.css"
+      ],
+      "states": [
+        "guest",
+        "no-entitlement",
+        "expired"
+      ],
+      "contract": "仅公开摘要与gate-original；不输出付费正文。",
+      "bindings": [
+        "ACCESS_LABEL_TEXT",
+        "DATE_TEXT",
+        "ORIGINAL_GATE_HTML",
+        "ORIGINAL_ID_ATTR",
+        "PUBLIC_EXCERPT_TEXT",
+        "TITLE_TEXT"
+      ]
+    },
+    {
+      "id": "article-directory",
+      "title": "文章/学习目录排版",
+      "path": "layout/article-directory.html",
+      "container": "main.article-hub",
+      "owner": "isaac-site-catalog.php",
+      "styles": [
+        "styles/article-hub.css"
+      ],
+      "states": [
+        "desktop",
+        "mobile",
+        "loading",
+        "history-restored",
+        "no-js-fallback",
+        "nested-topic-open",
+        "life-open",
+        "numbered-page"
+      ],
+      "contract": "N08：首屏完整公开目录树，分支有稳定data-directory-key，分组summary可开合且直接选择分组，无查看全部。目录DOM与手机分类保留，局部替换article-heading/article-results；history保存URL/开合/滚动。仅增强writing/strategy列表，正文链接保持独立身份，禁止预载受保护正文。 N10 topic与人生展开真实文章；N11无最新模块；N12分页数字窗口和省略号。目录首屏含全部公开标题/规范链接，末级原文链接不被列表路由接管。",
+      "bindings": [
+        "ACTIVE_CATALOG_ATTR",
+        "ARTICLE_ROWS_OR_EMPTY_HTML",
+        "ARTICLE_TOOLBAR_HTML",
+        "CURRENT_DIRECTORY_HTML",
+        "CURRENT_MOBILE_FILTERS_HTML",
+        "CURRENT_MOBILE_NAV_HTML",
+        "INTRO_TEXT",
+        "PAGINATION_HTML",
+        "RESULT_COUNT_TEXT",
+        "TITLE_TEXT"
+      ],
+      "scripts": [
+        "scripts/article-list.js"
+      ]
+    },
+    {
+      "id": "article-row",
+      "title": "单篇列表行",
+      "path": "layout/article-row.html",
+      "container": "main.article-hub",
+      "owner": "isaac-site-catalog.php::item_row",
+      "styles": [
+        "styles/article-hub.css"
+      ],
+      "states": [
+        "free",
+        "locked"
+      ],
+      "contract": "ORIGINAL_ROW_SOCIAL_HTML来自原渲染器，保留同一ID/真实计数；公开摘要为空则省略p。",
+      "bindings": [
+        "ACCESS_ICON_HTML",
+        "ACCESS_LABEL_ATTR",
+        "ACCESS_LABEL_TEXT",
+        "ARTICLE_ID_ATTR",
+        "CANONICAL_URL",
+        "DATE_ATTR",
+        "DATE_TEXT",
+        "ORIGINAL_ROW_SOCIAL_HTML",
+        "PUBLIC_EXCERPT_TEXT",
+        "TITLE_ATTR",
+        "TITLE_TEXT",
+        "TOPIC_TEXT"
+      ]
+    },
+    {
+      "id": "prompt-detail",
+      "title": "Skill原生详情",
+      "path": "layout/prompt-detail.html",
+      "container": "main.isp.isp-prompt-library",
+      "owner": "isaac-prompt-skills.php::detail",
+      "styles": [
+        "styles/site-pages.css",
+        "styles/prompt-skills.css"
+      ],
+      "states": [
+        "guest",
+        "no-entitlement",
+        "allowed"
+      ],
+      "contract": "SERVER_SELECTED_CONTENT_OR_GATE_HTML由can_skills唯一决定；V06不恢复外围推荐/重复导航。 Wrapped by skill-shell; authorized local anchors appear in directory, no duplicate prompt-contents.",
+      "bindings": [
+        "CATEGORY_TEXT",
+        "CATEGORY_URL",
+        "INPUTS_TEXT",
+        "NUMBER_TEXT",
+        "OUTPUTS_TEXT",
+        "PUBLIC_SUMMARY_TEXT",
+        "SERVER_SELECTED_CONTENT_OR_GATE_HTML",
+        "TITLE_TEXT"
+      ]
+    },
+    {
+      "id": "article-search",
+      "title": "文章目录搜索",
+      "path": "search/article-search.html",
+      "container": "main.article-hub",
+      "owner": "isaac-site-catalog.php::toolbar + article-list.js",
+      "styles": [
+        "styles/article-hub.css"
+      ],
+      "states": [
+        "no-js",
+        "closed",
+        "open",
+        "focus",
+        "query",
+        "clear"
+      ],
+      "contract": "复用searchControls/setSearch/refresh/Escape；同页只一个panel。",
+      "bindings": [
+        "CLEAR_QUERY_LINK_HTML",
+        "CONTEXT_HIDDEN_INPUTS_HTML",
+        "CURRENT_LIST_URL",
+        "CURRENT_SORT_LINKS_HTML",
+        "QUERY_ATTR"
+      ]
+    },
+    {
+      "id": "article-empty",
+      "title": "文章搜索空结果",
+      "path": "search/article-empty.html",
+      "container": "main.article-hub",
+      "owner": "original-writing/reader.php::render_index",
+      "styles": [
+        "styles/article-hub.css"
+      ],
+      "states": [
+        "empty"
+      ],
+      "contract": "无结果与错误分开处理。",
+      "bindings": []
+    },
+    {
+      "id": "prompt-search",
+      "title": "Skill搜索",
+      "path": "search/prompt-search.html",
+      "container": "main.isp.isp-prompt-library",
+      "owner": "isaac-prompt-skills.php::listing",
+      "styles": [
+        "styles/site-pages.css",
+        "styles/prompt-skills.css"
+      ],
+      "states": [
+        "empty-query",
+        "query",
+        "category",
+        "focus"
+      ],
+      "contract": "默认GET，常显，无需文章搜索切换器；仅元数据可检索。",
+      "bindings": [
+        "CATEGORY_HIDDEN_INPUT_HTML",
+        "QUERY_ATTR"
+      ]
+    },
+    {
+      "id": "prompt-empty",
+      "title": "Skill空结果",
+      "path": "search/prompt-empty.html",
+      "container": "main.isp.isp-prompt-library",
+      "owner": "isaac-prompt-skills.php::listing",
+      "styles": [
+        "styles/site-pages.css",
+        "styles/prompt-skills.css"
+      ],
+      "states": [
+        "empty"
+      ],
+      "contract": "清除筛选回提示词目录。",
+      "bindings": []
+    },
+    {
+      "id": "gate-original",
+      "title": "原创权限提示块",
+      "path": "access/gate-original.html",
+      "container": "body.ioa-page",
+      "owner": "original-writing/reader.php::render_article",
+      "styles": [
+        "styles/reader.css"
+      ],
+      "states": [
+        "locked"
+      ],
+      "contract": "这里只是视图；权限定级由原can_read负责。",
+      "bindings": [
+        "AUTH_RETURN_URL",
+        "REQUIRED_LEVEL_LABEL_TEXT"
+      ]
+    },
+    {
+      "id": "gate-skill-guest",
+      "title": "Skill访客提示",
+      "path": "access/gate-skill-guest.html",
+      "container": "main.isp.isp-prompt-library",
+      "owner": "isaac-prompt-skills.php::gate",
+      "styles": [
+        "styles/site-pages.css",
+        "styles/prompt-skills.css"
+      ],
+      "states": [
+        "guest"
+      ],
+      "contract": "按钮依赖styles/site-pages.css；登录redirect由站内路由生成。",
+      "bindings": [
+        "AUTH_RETURN_URL"
+      ]
+    },
+    {
+      "id": "gate-skill-member",
+      "title": "Skill无权益提示",
+      "path": "access/gate-skill-member.html",
+      "container": "main.isp.isp-prompt-library",
+      "owner": "isaac-prompt-skills.php::gate",
+      "styles": [
+        "styles/site-pages.css",
+        "styles/prompt-skills.css"
+      ],
+      "states": [
+        "no-entitlement",
+        "expired"
+      ],
+      "contract": "按钮依赖styles/site-pages.css；会员档位由服务器判断。",
+      "bindings": []
+    },
+    {
+      "id": "gate-learning-legacy",
+      "title": "存量学习渐隐层（兼容参考）",
+      "path": "access/gate-learning-legacy.html",
+      "container": "存量reader子文档",
+      "owner": "reader-gate.js::inject",
+      "styles": [
+        "styles/learning-gate.css"
+      ],
+      "states": [
+        "legacy-preview"
+      ],
+      "contract": "不得用于新iframe；旧JS负责父层移除/百分比/价格/边缘安全区；百分比只能使用校验后的1–99整数。",
+      "bindings": [
+        "CURRENT_PRICE_TEXT",
+        "PREVIEW_PERCENT_TEXT",
+        "PRIMARY_CTA_TEXT",
+        "PRIMARY_MEMBERSHIP_URL",
+        "REMAINING_PERCENT_TEXT",
+        "SECONDARY_AUTH_URL",
+        "SECONDARY_CTA_TEXT",
+        "SERVER_VALIDATED_PERCENT_ATTR"
+      ]
+    },
+    {
+      "id": "gate-learning-fallback",
+      "title": "存量学习服务端权限兜底",
+      "path": "access/gate-learning-fallback.html",
+      "container": "存量reader父文档",
+      "owner": "isaac-learning-library.php::gate_bar",
+      "styles": [
+        "styles/learning-gate.css"
+      ],
+      "states": [
+        "legacy-preview-no-js",
+        "legacy-injection-failed"
+      ],
+      "contract": "原服务端兜底；注入#isaac-gate成功后原JS删除此层。不能与child gate重复展示。百分比/价格由服务端决定。",
+      "bindings": [
+        "CURRENT_PRICE_TEXT",
+        "MEMBERSHIP_RETURN_URL",
+        "PREVIEW_PERCENT_TEXT"
+      ]
+    },
+    {
+      "id": "gate-membership-legacy",
+      "title": "旧strategy文章原生渐隐权限层（兼容参考）",
+      "path": "access/gate-membership-legacy.html",
+      "container": "body[data-im-preview][data-im-gate]，旧strategy正文",
+      "owner": "membership/render.php::Isaac_Membership_View::gate/article",
+      "styles": [
+        "styles/membership-legacy-gate.css"
+      ],
+      "states": [
+        "legacy-strategy-locked"
+      ],
+      "contract": "公开样本/strategy/palantir-ontology/仍活跃。服务端article()截断正文；旧membership.js拥有data-im-open/data-im-direct和唯一offer dialog，不再加一份弹窗/支付流程。当前40%为服务端配额，比例改变时一并更新meter宽度，不只改文字。新原生写作不采用此旧阅读器。",
+      "bindings": [
+        "CURRENT_PRICE_TEXT",
+        "PREVIEW_PERCENT_TEXT",
+        "REMAINING_PERCENT_TEXT"
+      ]
+    },
+    {
+      "id": "skill-shell",
+      "title": "Skill目录与正文布局",
+      "path": "layout/skill-shell.html",
+      "container": "main.isp-skills / main.isp-prompt-library",
+      "owner": "isaac-prompt-skills.php::layout + membership/pages.php::skills_page",
+      "styles": [
+        "styles/site-pages.css",
+        "styles/prompt-skills.css"
+      ],
+      "scripts": [
+        "scripts/prompt-skills.js"
+      ],
+      "states": [
+        "desktop",
+        "mobile-collapsed",
+        "mobile-open",
+        "no-js",
+        "guest",
+        "authorized"
+      ],
+      "contract": "Directory contains public metadata; body uses unchanged server authorization. One directory only.",
+      "bindings": [
+        "SERVER_GENERATED_DIRECTORY_HTML",
+        "SERVER_AUTHORIZED_PAGE_HTML"
+      ]
+    },
+    {
+      "id": "directory-branch",
+      "title": "逐级目录分支",
+      "path": "layout/directory-branch.html",
+      "container": "details.directory-group",
+      "owner": "Isaac_Site_Catalog::branch/tree",
+      "styles": [
+        "styles/article-hub.css"
+      ],
+      "scripts": [
+        "scripts/article-list.js"
+      ],
+      "states": [
+        "closed",
+        "open",
+        "current",
+        "reduced-motion",
+        "no-js"
+      ],
+      "contract": "仅真实非空下级使用details；空分支调用原生link，不输出空箭头。PUBLIC_CHILDREN_HTML来自owner递归分支或directory-articles内公开标题/原文规范链接，不能嵌受保护正文。URL/key/标题按上下文转义，OPEN/CURRENT属性只能由服务端布尔状态生成，不能接收任意用户HTML；由article-list.js唯一绑定开合/历史。",
+      "bindings": [
+        "CURRENT_ARIA_ATTR",
+        "CURRENT_CLASS_ATTR",
+        "DIRECTORY_KEY_ATTR",
+        "DIRECTORY_TITLE_TEXT",
+        "DIRECTORY_URL_ATTR",
+        "OPEN_ATTR",
+        "PUBLIC_CHILDREN_HTML",
+        "PUBLIC_COUNT_HTML"
+      ]
+    },
+    {
+      "id": "article-pagination",
+      "title": "数字页码与省略号",
+      "path": "layout/article-pagination.html",
+      "container": "nav.article-paging",
+      "owner": "Isaac_Site_Catalog::paging",
+      "styles": [
+        "styles/article-hub.css"
+      ],
+      "scripts": [
+        "scripts/article-list.js"
+      ],
+      "states": [
+        "start",
+        "middle",
+        "end",
+        "small-page-count",
+        "mobile",
+        "no-js"
+      ],
+      "contract": "总页<=1不输出整个组件；PREVIOUS/NEXT使用paging-step链接或aria-disabled=true的span；数字a.paging-number具有真实保留参数的URL、aria-label及当前页aria-current=page，span.paging-ellipsis仅为非交互省略号。只用owner生成的页码HTML，不能拼入任意请求HTML。",
+      "bindings": [
+        "NEXT_PAGE_HTML",
+        "PAGINATION_NUMBERS_HTML",
+        "PREVIOUS_PAGE_HTML"
+      ]
+    },
+    {
+      "id": "site-manager",
+      "title": "统一内容工作台",
+      "path": "admin/site-manager.php",
+      "owner": "site-manager",
+      "styles": [
+        "admin/site-manager.css"
+      ],
+      "scripts": [
+        "admin/site-manager.js"
+      ],
+      "states": [
+        "loading",
+        "saved_draft",
+        "published",
+        "conflict",
+        "history"
+      ],
+      "contract": "WordPress capability+nonce、原身份owner与版本守卫在服务端验证；模板仅是实际UI源码快照。",
+      "bindings": []
+    },
+    {
+      "id": "document-import",
+      "title": "私有文档转换预览",
+      "path": "admin/document-import.php",
+      "owner": "document-import",
+      "styles": [
+        "admin/document-import.css"
+      ],
+      "scripts": [
+        "admin/document-import.js"
+      ],
+      "states": [
+        "converting",
+        "preview",
+        "adopted_draft",
+        "failed"
+      ],
+      "contract": "WordPress capability+nonce、原身份owner与版本守卫在服务端验证；模板仅是实际UI源码快照。",
+      "bindings": []
+    }
+  ]
+}

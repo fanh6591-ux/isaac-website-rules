@@ -1,0 +1,17 @@
+(()=>{'use strict';const app=document.querySelector('#idi-app');if(!app)return;
+const config=window.IsaacDocumentImport,form=document.querySelector('#idi-upload'),status=document.querySelector('#idi-status'),section=document.querySelector('#idi-candidate'),preview=document.querySelector('#idi-preview'),mode=document.querySelector('#idi-mode'),adopt=document.querySelector('#idi-adopt'),edit=document.querySelector('#idi-edit');let job=null,sequence=0,busy=false,previewToken=null;
+function lock(on){busy=on;form.querySelector('button').disabled=on;adopt.disabled=on||!job||!previewToken;mode.disabled=on;}
+function endpoint(route){const u=new URL(config.api,location.href),[path,query='']=route.split('?');if(u.searchParams.has('rest_route'))u.searchParams.set('rest_route',u.searchParams.get('rest_route').replace(/\/?$/,'/')+path);else u.pathname=u.pathname.replace(/\/?$/,'/')+path;for(const [k,v] of new URLSearchParams(query))u.searchParams.set(k,v);return u.href;}
+async function api(route,options={}){const response=await fetch(endpoint(route),{credentials:'same-origin',...options,headers:{'X-WP-Nonce':config.nonce,...options.headers}});let data;try{data=await response.json();}catch{throw Error('服务返回异常，请稍后重试。');}if(!response.ok)throw Error(data.message||'导入失败。');return data;}
+async function render(){previewToken=null;const current=++sequence;const data=await api('preview?'+new URLSearchParams({job_id:job.job_id,display_mode:job.format==='pdf'?mode.value:'html'}));if(current!==sequence)return;
+ preview.querySelectorAll('.isaac-document-pdf').forEach(el=>el.dispatchEvent(new Event('isaac:pdf-dispose')));
+ preview.innerHTML=data.preview_html;previewToken=data.preview_token;document.querySelector('#idi-name').textContent=data.original.name;
+ const list=document.querySelector('#idi-warnings');list.replaceChildren();for(const warning of data.diagnostics.warnings){const li=document.createElement('li');li.textContent=warning;list.append(li);}
+ document.querySelector('#idi-mode-label').hidden=data.format!=='pdf';
+ const source=document.querySelector('#idi-original');source.href=data.resources.find(r=>r.id==='original').url+'&download=1';
+ section.hidden=false;document.dispatchEvent(new CustomEvent('isaac:document-ready'));}
+form.addEventListener('submit',async e=>{e.preventDefault();if(busy)return;lock(true);job=null;previewToken=null;edit.hidden=true;section.hidden=true;status.textContent='正在转换文档…';
+ try{const body=new FormData(form);body.append('target_key',app.dataset.target);body.append('expected',app.dataset.expected);job=await api('import',{method:'POST',body});mode.value='pdf-layout';await render();status.textContent='转换完成。请检查正文、图片和表格，再采用到草稿。';}catch(e){status.textContent=e.message;}finally{lock(false);}});
+mode.addEventListener('change',async()=>{if(busy||!job)return;lock(true);try{await render();status.textContent='已切换预览方式。';}catch(e){status.textContent=e.message;mode.value='pdf-layout';await render();}finally{lock(false);}});
+adopt.addEventListener('click',async()=>{if(busy||!job)return;lock(true);status.textContent='正在保存草稿…';try{const result=await api('adopt',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({job_id:job.job_id,display_mode:job.format==='pdf'?mode.value:'html',preview_token:previewToken})});edit.href=result.edit_url;edit.hidden=false;status.textContent='已采用到草稿。请打开编辑器继续修改并决定发布。';job=null;}catch(e){status.textContent=e.message;}finally{lock(false);}});
+})();

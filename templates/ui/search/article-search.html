@@ -1,0 +1,10 @@
+<div class="article-toolbar">
+  <nav class="article-sort" aria-label="文章排序">{{CURRENT_SORT_LINKS_HTML}}</nav>
+  <button type="button" class="article-search-toggle" hidden aria-label="搜索当前分类" aria-controls="article-search-panel" aria-expanded="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg></button>
+</div>
+<form class="article-search" id="article-search-panel" method="get" action="{{CURRENT_LIST_URL}}">
+  <label for="article-search">搜索当前分类</label>
+  <div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input id="article-search" name="q" type="search" autocomplete="off" value="{{QUERY_ATTR}}" placeholder="搜索文章" maxlength="100"><button type="submit">搜索</button></div>
+  {{CONTEXT_HIDDEN_INPUTS_HTML}}
+  {{CLEAR_QUERY_LINK_HTML}}
+</form>

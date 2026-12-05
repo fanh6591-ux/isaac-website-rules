@@ -1,0 +1,125 @@
+{
+ "captured_at": "2026-12-03 17:12:55",
+ "shots": {
+  "home-desktop": {
+   "url": "https://isaac2024.online/",
+   "viewport": "desktop",
+   "status": 200,
+   "sha256": "b0fc6bceba5df295cf874e49b41610f55569bb594bc0a31e24f0c6df3daeb28d"
+  },
+  "strategy-desktop": {
+   "url": "https://isaac2024.online/strategy/",
+   "viewport": "desktop",
+   "status": 200,
+   "sha256": "ba06f47b4dbeb722755d7301014beb6dfae2917e136fea03a28a7f17e8735fb0"
+  },
+  "marketing-desktop": {
+   "url": "https://isaac2024.online/strategy/?section=marketing",
+   "viewport": "desktop",
+   "status": 200,
+   "sha256": "3a37bacc137a485c0f39e53dce241d1cbfded46674fe75756b41c8fa48c34547"
+  },
+  "channel-life-desktop": {
+   "url": "https://isaac2024.online/writing/?channel=life-principles",
+   "viewport": "desktop",
+   "status": 200,
+   "sha256": "4a2b611d853f122aade4bbdde1b601760f1f6623ebf494a844e98c0d3c9cac07"
+  },
+  "article-free-desktop": {
+   "url": "https://isaac2024.online/writing/video-effects-07/",
+   "viewport": "desktop",
+   "status": 200,
+   "sha256": "f79826d975c9648f2d74b5ce68aef5b1886210b18d89d72b2932e21eecf277a5"
+  },
+  "article-gated-desktop": {
+   "url": "https://isaac2024.online/strategy/learn/fde8afedeaf7facab7a0d7c/",
+   "viewport": "desktop",
+   "status": 200,
+   "sha256": "b2e1dd5aa4f5c9475b006753d273b1cf8717957a747ba90f7faed73586f0d93a"
+  },
+  "skills-desktop": {
+   "url": "https://isaac2024.online/skills/",
+   "viewport": "desktop",
+   "status": 200,
+   "sha256": "faa88bd7f0913de95e07cab7f41a8a218927246f671b2b5d2019af3bd93a7eff"
+  },
+  "prompts-desktop": {
+   "url": "https://isaac2024.online/skills/prompts/",
+   "viewport": "desktop",
+   "status": 200,
+   "sha256": "0ded85d9f59df06710a28f3b3728333a2dace1ff64040316079aa0fc9875165c"
+  },
+  "membership-desktop": {
+   "url": "https://isaac2024.online/membership/",
+   "viewport": "desktop",
+   "status": 200,
+   "sha256": "630965cf149a1bd80f30badd7aed7faa7e0d1f30a33eca89499ecc3bc18c1f6a"
+  },
+  "about-desktop": {
+   "url": "https://isaac2024.online/about/",
+   "viewport": "desktop",
+   "status": 200,
+   "sha256": "d8ca05183efe7053013ef91e7f1dc64971713b46b275275bfdc9d10d1c0fa439"
+  },
+  "home-mobile": {
+   "url": "https://isaac2024.online/",
+   "viewport": "mobile",
+   "status": 200,
+   "sha256": "0b338587efd127cea0d07e7e327c1e3dafe3e018853ecceaa2ec74b33b42a818"
+  },
+  "strategy-mobile": {
+   "url": "https://isaac2024.online/strategy/",
+   "viewport": "mobile",
+   "status": 200,
+   "sha256": "672ee3b231c1b2f1c50128470dacd5750cb7f3eabe9d990ef2e0ad1ea5f60f5e"
+  },
+  "marketing-mobile": {
+   "url": "https://isaac2024.online/strategy/?section=marketing",
+   "viewport": "mobile",
+   "status": 200,
+   "sha256": "db9fd1354cab6c5a6cbded453ee98a488eb03ee5059231eb48117ef50d405c85"
+  },
+  "channel-life-mobile": {
+   "url": "https://isaac2024.online/writing/?channel=life-principles",
+   "viewport": "mobile",
+   "status": 200,
+   "sha256": "5a105b7db7999a9a964ced50702e687e91b80229e035c9263c589e9e9bc5579e"
+  },
+  "article-free-mobile": {
+   "url": "https://isaac2024.online/writing/video-effects-07/",
+   "viewport": "mobile",
+   "status": 200,
+   "sha256": "a05aa4b620b85726e3f8ed6620a0e5db3dea58a79530602d436083a920915a9f"
+  },
+  "article-gated-mobile": {
+   "url": "https://isaac2024.online/strategy/learn/fde8afedeaf7facab7a0d7c/",
+   "viewport": "mobile",
+   "status": 200,
+   "sha256": "9ce0a2747b2ee0384020e95d0abd8e5a52d8863009446c433291d36377c056b4"
+  },
+  "skills-mobile": {
+   "url": "https://isaac2024.online/skills/",
+   "viewport": "mobile",
+   "status": 200,
+   "sha256": "50e8ac1ecc6001b449e29ac14192dfee268ef1446bada56de1edb6ce8e499a4d"
+  },
+  "prompts-mobile": {
+   "url": "https://isaac2024.online/skills/prompts/",
+   "viewport": "mobile",
+   "status": 200,
+   "sha256": "5fc0d20a1d1b7be59469382edd4fb3f2b1466140e489a29e1e9530a649c7104d"
+  },
+  "membership-mobile": {
+   "url": "https://isaac2024.online/membership/",
+   "viewport": "mobile",
+   "status": 200,
+   "sha256": "1d77a667dc64d9b258bcbddffb9ac0fa88abc92dbba5aa9193c06f6376fb1d66"
+  },
+  "about-mobile": {
+   "url": "https://isaac2024.online/about/",
+   "viewport": "mobile",
+   "status": 200,
+   "sha256": "e15bf4e08c3f6f28589183827c732ad2aa807c0801f5224d7614a178ab0d39e2"
+  }
+ }
+}

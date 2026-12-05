@@ -1,0 +1,76 @@
+{
+  "site": "https://isaac2024.online",
+  "note": "截图基线要拍的页面。可增删；改完重新 capture。content=列表会随新文章变化，对比时出现差异先看差异图再决定是否接受。 关于页的3D场景在iframe#stage-frame里，会自己动，已遮住；它的流畅度由性能规则P03–P10检查。",
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "scale": 1,
+      "mobile": false
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "scale": 2,
+      "mobile": true
+    }
+  },
+  "mask": [
+    "canvas",
+    "iframe#stage-frame",
+    "[data-list-like-count]",
+    "video"
+  ],
+  "pages": [
+    {
+      "name": "home",
+      "url": "/",
+      "kind": "layout"
+    },
+    {
+      "name": "strategy",
+      "url": "/strategy/",
+      "kind": "content"
+    },
+    {
+      "name": "marketing",
+      "url": "/strategy/?section=marketing",
+      "kind": "content"
+    },
+    {
+      "name": "channel-life",
+      "url": "/writing/?channel=life-principles",
+      "kind": "content"
+    },
+    {
+      "name": "article-free",
+      "url": "/writing/video-effects-07/",
+      "kind": "layout"
+    },
+    {
+      "name": "article-gated",
+      "url": "/strategy/learn/fde8afedeaf7facab7a0d7c/",
+      "kind": "layout"
+    },
+    {
+      "name": "skills",
+      "url": "/skills/",
+      "kind": "layout"
+    },
+    {
+      "name": "prompts",
+      "url": "/skills/prompts/",
+      "kind": "layout"
+    },
+    {
+      "name": "membership",
+      "url": "/membership/",
+      "kind": "layout"
+    },
+    {
+      "name": "about",
+      "url": "/about/",
+      "kind": "layout"
+    }
+  ]
+}

@@ -1,0 +1,928 @@
+{
+ "version": "2.2.0",
+ "site": "https://isaac2024.online",
+ "source_date": "2026-12-03",
+ "prompt_ui_release": "20261124T164237Z",
+ "evidence_kind": "Dated source snapshots. 2.0.0 adds real WordPress content manager/importer UI and dynamic taxonomy; earlier UI keeps its original dated evidence.",
+ "files": [
+  {
+   "path": "wp-content/mu-plugins/isaac-site-catalog.php",
+   "sha256": "24c3bff9048d51668f491fac8de328ddcfafd23deddbcc322187f1dbf9c54c5b",
+   "source_release": "2.2.0-sync-20261203"
+  },
+  {
+   "path": "wp-content/mu-plugins/original-writing/reader.php",
+   "sha256": "32f23cf6e2b7f6d27b1d37f9cb6d0c5b3256cf7dbf2536b129bb862bf54fa618",
+   "source_release": "2.2.0-sync-20261203"
+  },
+  {
+   "path": "wp-content/mu-plugins/original-writing/reader.css",
+   "sha256": "172a9e2713cf82f75bbd46f1edcf3af3cf6e0a003f82d37f7979ca62609b4b67",
+   "source_release": "20261124-gate-contrast"
+  },
+  {
+   "path": "wp-content/mu-plugins/isaac-learning-library.php",
+   "sha256": "d763a771c4fad6bdbf69c8ee2992e35b6857d3b07bf92d54c4bd646f700c607d",
+   "source_release": "2.2.0-sync-20261203"
+  },
+  {
+   "path": "wp-content/mu-plugins/isaac-prompt-skills.php",
+   "sha256": "1f13c795c75d568cf8c1b0170bb42919fe79d841d7f87d6ee3e938943789cef6",
+   "source_release": "2.2.0-sync-20261203"
+  },
+  {
+   "path": "membership-assets/article-hub.css",
+   "sha256": "dfcae9ff603d67e0e48aaf71e9f697c9de9e791285bbf18855dcacfcec4d1204",
+   "source_release": "solid-QEkNjh-directory-depth-20261125T013133Z"
+  },
+  {
+   "path": "membership-assets/article-list.js",
+   "sha256": "311d47442933559d49ba4ed94faa40d055b134207e749feabaf86b59dd694e13",
+   "source_release": "solid-QEkNjh-directory-depth-20261125T013133Z"
+  },
+  {
+   "path": "membership-assets/site-pages.css",
+   "sha256": "d04c368e0748a51ca4735de45b4291de3d3ccdbf61e78c01afad0b39e70caf07"
+  },
+  {
+   "path": "public/membership-assets/reader-gate.js",
+   "sha256": "ee35d58b225df17508457bbc5fecad37371693f57076af2a0e36261e0077772f"
+  },
+  {
+   "path": "public/membership-assets/learning-gate.css",
+   "sha256": "1191cb4a54560a81232f8d6662100f969b88105560461808c295a25624563bec"
+  },
+  {
+   "path": "skills-assets/prompt-skills.css",
+   "sha256": "6946a337bdbb55453c2355f61634a417aa445cc6433d6b60c86a522317738b93",
+   "source_release": "20261124T164237Z"
+  },
+  {
+   "path": "skills-assets/prompt-skills.js",
+   "sha256": "826db5f34599c486fe0e74e1ab33e5d4010f623cd2af3416067b92049990ffa8",
+   "source_release": "20261124T164237Z"
+  },
+  {
+   "path": "wp-content/mu-plugins/membership/render.php",
+   "sha256": "4b410bc69f2eda261caa886a3ab2ffcf5b006465845637c9c756c8d2a01ae961",
+   "source_release": "2.2.0-sync-20261203"
+  },
+  {
+   "path": "public/membership-assets/membership.css",
+   "sha256": "895e98965c9cb3c73dc64e5e52edda76158f5b8e37e793abb6f15ac6d4873d6d"
+  },
+  {
+   "path": "public/membership-assets/membership.js",
+   "sha256": "747b87e63bf8a88659408f15ed27247d34503bbfd43f021e57bb46c79ad11f4a"
+  },
+  {
+   "path": "home-assets/experience-20260926-v1/site/eager-reading-20260927-134121/navigation.js",
+   "sha256": "59b2482e2e87cc0704c9df60ff99cab3e757549ffb8da9abd4754cf45947dfb0",
+   "source_release": "20261124T164237Z"
+  },
+  {
+   "path": "home-assets/experience-20260926-v1/site/index.html",
+   "sha256": "7d34cc4b9e689db5fd4a36581cd4b6bc4a90ed01167763ef80ca7e62dd8f3fea",
+   "source_release": "2.2.0-sync-20261203"
+  },
+  {
+   "path": "skills-assets/site-transition.js",
+   "sha256": "7ee267df9974cd7da9316073cfcb4c34aa696446c2bfe2fbbc397d1c134d393a",
+   "source_release": "20261124T164237Z"
+  },
+  {
+   "path": "wp-content/mu-plugins/membership/pages.php",
+   "sha256": "27bf9cc2ac9d66168966d059e36a8d9203b150b0fae37536ab944d47df8565a8",
+   "source_release": "2.2.0-sync-20261203"
+  },
+  {
+   "path": "wp-content/mu-plugins/site-manager/admin.php",
+   "sha256": "fd91d9bca61a0314c7f5f6512481685ea02e8f516cd971b75f27a3c9d72b6535",
+   "source_release": "20261125-wp-template"
+  },
+  {
+   "path": "wp-content/mu-plugins/site-manager/admin.css",
+   "sha256": "279a6b81b013cee8d0e64e3270b5c5ab6958b67ef5ac1aa5acf14a5283e08dda",
+   "source_release": "20261125-wp-template"
+  },
+  {
+   "path": "wp-content/mu-plugins/site-manager/admin.js",
+   "sha256": "ba632e650d92696d07a57a6ca332b41bff3273384cbd9d66c2c63aa7fb48b731",
+   "source_release": "20261125-wp-template"
+  },
+  {
+   "path": "wp-content/mu-plugins/document-import/admin.php",
+   "sha256": "407b3c4073a45df9955cfb71be1e8df1204ef1828c71dc52750f8c507ed0b22b",
+   "source_release": "20261125-wp-template"
+  },
+  {
+   "path": "wp-content/mu-plugins/document-import/admin.css",
+   "sha256": "4e754aea705e6e41633ed2f6f26a471bfbc86581268cd364e0d1af0507d5d020",
+   "source_release": "20261125-wp-template"
+  },
+  {
+   "path": "wp-content/mu-plugins/document-import/admin.js",
+   "sha256": "57dc5d6eb4fe3bce6d3cb1749497d6c41d68c957a7bccfc3e86badad88c8c2fb",
+   "source_release": "20261125-wp-template"
+  }
+ ],
+ "styles": [
+  {
+   "path": "templates/ui/styles/article-hub.css",
+   "sha256": "dfcae9ff603d67e0e48aaf71e9f697c9de9e791285bbf18855dcacfcec4d1204",
+   "mode": "exact source snapshot",
+   "source_release": "solid-QEkNjh-directory-depth-20261125T013133Z"
+  },
+  {
+   "path": "templates/ui/styles/learning-gate.css",
+   "sha256": "46eface7e32523576c056cb7de4cd7079501abfc0c6208713df4614f06192dd3",
+   "mode": "exact parent CSS + reader-gate.js CSS string"
+  },
+  {
+   "path": "templates/ui/styles/membership-legacy-gate.css",
+   "sha256": "d8c144fcb4f08d44715ea19cbe59de15d359a55fd9096df5fca1b1c92ed7bfda",
+   "mode": "selected exact selectors/declarations + media from membership.css; excludes payment/provider UI"
+  },
+  {
+   "path": "templates/ui/styles/prompt-skills.css",
+   "sha256": "6946a337bdbb55453c2355f61634a417aa445cc6433d6b60c86a522317738b93",
+   "mode": "exact source snapshot",
+   "source_release": "20261124T164237Z"
+  },
+  {
+   "path": "templates/ui/styles/reader.css",
+   "sha256": "172a9e2713cf82f75bbd46f1edcf3af3cf6e0a003f82d37f7979ca62609b4b67",
+   "mode": "exact source snapshot",
+   "source_release": "20261124-gate-contrast"
+  },
+  {
+   "path": "templates/ui/styles/site-pages.css",
+   "sha256": "3edd5c9f1264a7b2bfeea0f6a76cd01b9c9e7833453d6b0f7dfebec479239e8e",
+   "mode": "exact base excerpt lines 2–20; excludes unrelated shared modules"
+  },
+  {
+   "path": "templates/ui/admin/document-import.css",
+   "sha256": "4e754aea705e6e41633ed2f6f26a471bfbc86581268cd364e0d1af0507d5d020",
+   "source_release": "20261125-wp-template"
+  },
+  {
+   "path": "templates/ui/admin/site-manager.css",
+   "sha256": "279a6b81b013cee8d0e64e3270b5c5ab6958b67ef5ac1aa5acf14a5283e08dda",
+   "source_release": "20261125-wp-template"
+  }
+ ],
+ "routes": [
+  {
+   "name": "latest",
+   "url": "https://isaac2024.online/writing/",
+   "status": 200,
+   "file": "dom/latest.html",
+   "sha256": "770b582b1fdcbebe9776705c28bca2cc1c624bf49b02963f684bb711efeb4162",
+   "h1": 1,
+   "iframe": 0,
+   "gate": 0,
+   "search_inputs": 1,
+   "snapshot_release": "pre-directory-1.2.0, 2026-11-24",
+   "retired_as_current_baseline": "N11/1.3.0 removes this module; current /writing/ redirects to /strategy/; retained solely as historical DOM evidence."
+  },
+  {
+   "name": "learning-paid-list",
+   "url": "https://isaac2024.online/strategy/?group=foundation",
+   "status": 200,
+   "file": "dom/learning-paid-list.html",
+   "sha256": "e0c3e622be5f7f5846c56ecbed8642f91ee8a91dde01cf86e39eba3121e68fa5",
+   "h1": 1,
+   "iframe": 0,
+   "gate": 0,
+   "search_inputs": 1,
+   "snapshot_release": "pre-directory-1.2.0, 2026-11-24"
+  },
+  {
+   "name": "legacy-locked",
+   "url": "https://isaac2024.online/strategy/learn/fde8afedeaf7facab7a0d7c/",
+   "status": 200,
+   "file": "dom/legacy-locked.html",
+   "sha256": "c038bc85bb88c489b47e096575dcd9d3f2ea02460096c95dc7ea4f6bd87eecea",
+   "h1": 1,
+   "iframe": 1,
+   "gate": 1,
+   "search_inputs": 0,
+   "snapshot_release": "pre-directory-1.2.0, 2026-11-24"
+  },
+  {
+   "name": "legacy-preview-frame-0",
+   "url": "https://isaac2024.online/strategy/original/fde8afedeaf7facab7a0d7c.html",
+   "status": 200,
+   "file": "dom/legacy-preview-frame-0.html",
+   "sha256": "e3a78864f0bfa7140562172c5dab0bf18dcac94e236957bb42355b7408845bdc",
+   "h1": 1,
+   "iframe": 0,
+   "gate": 0,
+   "search_inputs": 0,
+   "snapshot_release": "pre-directory-1.2.0, 2026-11-24"
+  },
+  {
+   "name": "native-free",
+   "url": "https://isaac2024.online/writing/video-effects-07/",
+   "status": 200,
+   "file": "dom/native-free.html",
+   "sha256": "b1ef3627f0c555a6c4f3a9810b570eeb67ac2797865a65d2ca5651d01191aaf7",
+   "h1": 1,
+   "iframe": 0,
+   "gate": 0,
+   "search_inputs": 0,
+   "snapshot_release": "pre-directory-1.2.0, 2026-11-24"
+  },
+  {
+   "name": "skills-trimmed",
+   "url": "https://isaac2024.online/skills/",
+   "status": 200,
+   "file": "dom/skills-trimmed.html",
+   "sha256": "3809960e77c2faf474bab38af660fb5e9256e428f8b591b8b9defdcb9a9d055a",
+   "h1": 1,
+   "iframe": 0,
+   "gate": 0,
+   "search_inputs": 0,
+   "snapshot_release": "pre-directory-1.2.0, 2026-11-24"
+  },
+  {
+   "name": "prompt-list-trimmed",
+   "url": "https://isaac2024.online/skills/prompts/",
+   "status": 200,
+   "file": "dom/prompt-list-trimmed.html",
+   "sha256": "4967cc08589b7b72282050c45d3c538e649c64b97339d3a921f54ece6c0d4d91",
+   "h1": 1,
+   "iframe": 0,
+   "gate": 0,
+   "search_inputs": 1,
+   "snapshot_release": "pre-directory-1.2.0, 2026-11-24"
+  },
+  {
+   "name": "prompt-locked-trimmed",
+   "url": "https://isaac2024.online/skills/prompts/viral-content-ideas/",
+   "status": 200,
+   "file": "dom/prompt-locked-trimmed.html",
+   "sha256": "aaf893818bbd3b1c5a3519bf8011cb8b461d477812497c4d6ab1a9d10d5fceff",
+   "h1": 1,
+   "iframe": 0,
+   "gate": 1,
+   "search_inputs": 0,
+   "snapshot_release": "pre-directory-1.2.0, 2026-11-24"
+  }
+ ],
+ "limitations": [
+  "原生付费ioa-gate已有正式访客样本/writing/life-map/；本次核对320/390/1440的默认、hover、focus线上对比度及390截图，不将其等同于真实会员登录或支付验收。visited/active有显式CSS规则，本次9项浏览器报告未单独覆盖这两种状态。",
+  "imported学习frame HTTP为服务端公开试看；本次源核对代理在真实浏览器确认父层0、子层唯一可见#isaac-gate。未测试真实支付。",
+  "模板仅存占位结构/CSS，无实际用户、付费全文、认证cookie或原聊天。",
+  "1.2.0更新目录模板与同页导航验证；gate、prompt截图/样本保留各自原日期与边界。原生付费内容本轮发布另有文章验收，不把目录测试当作支付成功。",
+  "1.2.1仅更新Skill和共享导航等待的实际源/图；N08目录/原生付费gate等仍按其各自验收日期，未重复开展真实支付。",
+  "1.3.0只更新目录层级、数字分页、撤最新入口及reader返回标签。34实际渲染列表/前后排序核对、浏览器和原生权限检查按记录范围；权益测试用连接局部临时表，未创建真实账号、登录或交易。旧目录/权限图与数据保留历史来源，不代表本轮重测全部系统。"
+ ],
+ "visuals": [
+  {
+   "path": "references/visuals/prompt-search-mobile.png",
+   "sha256": "60ac46ae78211dba8c368cf92ba8a5b144f224cc28232c876c0c83555c45f2c8",
+   "url": "https://isaac2024.online/skills/prompts/",
+   "viewport_width": 390,
+   "state": "Live guest; one collapsed mobile Skill directory; no duplicate tabs/categories",
+   "source_release": "20261124T164237Z",
+   "reviewed": "visually checked in this template task; other template states are source/DOM evidence as labelled"
+  },
+  {
+   "path": "references/visuals/native-paid-gate-mobile.png",
+   "sha256": "a51252d712211d84f44697dae73ce040c3e207a8b96d740f8efd5bb1b0a4f768",
+   "url": "https://isaac2024.online/writing/life-map/",
+   "viewport_width": 390,
+   "state": "guest; published native paid article; single permission gate with readable light CTA",
+   "source_release": "20261124-gate-contrast",
+   "reviewed": "Owner live screenshot visually reviewed in template maintenance task; does not show a logged-in member session."
+  },
+  {
+   "path": "references/visuals/skill-directory-desktop.png",
+   "sha256": "01d26fc50762e833757cb612e4a1a0feb2681daeb5b91845f233308d92adacf8",
+   "viewport_width": 1440,
+   "state": "Live guest; workpackage sidebar; resource prose unchanged",
+   "source_release": "20261124T164237Z"
+  },
+  {
+   "path": "references/visuals/navigation-loading.png",
+   "sha256": "5fff715225e1a7ddc8102679a7c63c05f07aa017de41fe736c579b17ec67bd2b",
+   "viewport_width": 1440,
+   "state": "Live script; navigation event triggers waiting state; delayed document navigation tested separately",
+   "source_release": "20261124T164237Z"
+  },
+  {
+   "path": "references/visuals/directory-mobile.png",
+   "sha256": "7793356a2864e9d83a2264cf8e4d5634a598c4fd33d2092e026446ca11229d94",
+   "scope": "AI与编程基础真实子项展开，390px，N10",
+   "viewport_width": 390,
+   "source_release": "solid-QEkNjh-directory-depth-20261125T013133Z",
+   "state": "Live stable: no busy, result opacity1, zero running animations and no overflow; reviewed by vDEx7H."
+  },
+  {
+   "path": "references/visuals/directory-life-desktop.png",
+   "sha256": "023887ea4ae8b7c60ac8bda6a2b6613c25249d3249760aec6f5ae41912374f1b",
+   "scope": "fresh直达人生总论，30篇真实子项可展开，1440px",
+   "viewport_width": 1440,
+   "source_release": "solid-QEkNjh-directory-depth-20261125T013133Z",
+   "state": "Live stable: no busy, result opacity1, zero running animations and no overflow; reviewed by vDEx7H."
+  },
+  {
+   "path": "references/visuals/directory-route-mobile.png",
+   "sha256": "852a5aeaea2ccd5910f9625a3645fb7e5f4f1ece20e30f0909df459f1df97555",
+   "scope": "学习路线与课程入口真实3篇，390px",
+   "viewport_width": 390,
+   "source_release": "solid-QEkNjh-directory-depth-20261125T013133Z",
+   "state": "Live stable: no busy, result opacity1, zero running animations and no overflow; reviewed by vDEx7H."
+  }
+ ],
+ "legacy_strategy": {
+  "url": "https://isaac2024.online/strategy/palantir-ontology/",
+  "status": 200,
+  "paywall": 1,
+  "dialog": 1,
+  "preview": true,
+  "css": [
+   "/membership-assets/membership.css?v=1.4.4"
+  ]
+ },
+ "browser_runtime": [
+  {
+   "path": "/writing/",
+   "frames": [
+    {
+     "url": "https://isaac2024.online/writing/",
+     "h1": 1,
+     "search": 1,
+     "gates": []
+    }
+   ]
+  },
+  {
+   "path": "/strategy/learn/fde8afedeaf7facab7a0d7c/",
+   "frames": [
+    {
+     "url": "https://isaac2024.online/strategy/learn/fde8afedeaf7facab7a0d7c/",
+     "h1": 1,
+     "search": 0,
+     "gates": []
+    },
+    {
+     "url": "https://isaac2024.online/strategy/original/fde8afedeaf7facab7a0d7c.html",
+     "h1": 1,
+     "search": 0,
+     "gates": [
+      {
+       "selector": "isaac-gate",
+       "visible": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "native_paid_sample": {
+  "url": "https://isaac2024.online/writing/life-map/",
+  "post_id": 612,
+  "min_level": 1,
+  "state": "guest",
+  "source_release": "20261124-gate-contrast",
+  "http_checks": [
+   {
+    "slug": "life-map",
+    "path": "/writing/life-map/",
+    "status": 200,
+    "no_full_body": true
+   },
+   {
+    "slug": "life-map",
+    "path": "/writing/life-map/?view=interactive",
+    "status": 200,
+    "no_full_body": true
+   },
+   {
+    "slug": "life-map",
+    "path": "/?p=612&post_type=isaac_writing",
+    "status": 200,
+    "no_full_body": true
+   },
+   {
+    "slug": "life-map",
+    "path": "/wp-json/wp/v2/isaac_writing/612",
+    "status": 404,
+    "no_full_body": true
+   },
+   {
+    "slug": "life-map",
+    "path": "/writing/preview/612/",
+    "status": 404,
+    "no_full_body": true
+   }
+  ],
+  "contrast_checks": [
+   {
+    "width": 320,
+    "state": "default",
+    "color": "rgb(17, 17, 17)",
+    "bg": "rgb(239, 239, 239)"
+   },
+   {
+    "width": 320,
+    "state": "hover",
+    "color": "rgb(17, 17, 17)",
+    "bg": "rgb(239, 239, 239)"
+   },
+   {
+    "width": 320,
+    "state": "focus",
+    "color": "rgb(17, 17, 17)",
+    "bg": "rgb(239, 239, 239)"
+   },
+   {
+    "width": 390,
+    "state": "default",
+    "color": "rgb(17, 17, 17)",
+    "bg": "rgb(239, 239, 239)"
+   },
+   {
+    "width": 390,
+    "state": "hover",
+    "color": "rgb(17, 17, 17)",
+    "bg": "rgb(239, 239, 239)"
+   },
+   {
+    "width": 390,
+    "state": "focus",
+    "color": "rgb(17, 17, 17)",
+    "bg": "rgb(239, 239, 239)"
+   },
+   {
+    "width": 1440,
+    "state": "default",
+    "color": "rgb(17, 17, 17)",
+    "bg": "rgb(239, 239, 239)"
+   },
+   {
+    "width": 1440,
+    "state": "hover",
+    "color": "rgb(17, 17, 17)",
+    "bg": "rgb(239, 239, 239)"
+   },
+   {
+    "width": 1440,
+    "state": "focus",
+    "color": "rgb(17, 17, 17)",
+    "bg": "rgb(239, 239, 239)"
+   }
+  ],
+  "report_sha256": "849c00edf956d1fc0b0db9d8244ea75613097b2c7bd5867af109a8398e509e8e",
+  "scope": "Reviewed owner live evidence and screenshot; no new frontend deployment or real member/payment test in this template update.",
+  "root_cause": ".ioa-page a overrides the less specific .ioa-button color",
+  "selector": ".ioa-page .ioa-gate a.ioa-button",
+  "states_in_css": [
+   "default",
+   "visited",
+   "hover",
+   "focus",
+   "active"
+  ],
+  "foreground": "#111111",
+  "background": "#efefef",
+  "reader_css_sha256": "172a9e2713cf82f75bbd46f1edcf3af3cf6e0a003f82d37f7979ca62609b4b67",
+  "reader_php_sha256": "2ac2ed1b8319e9c555066a7c22aff0aba0d2d7c2fe34ccf9f295382b94416556",
+  "database_writes_in_gate_fix": false
+ },
+ "directory_release": {
+  "release": "directory-20261124T161712Z",
+  "routes": [
+   "https://isaac2024.online/writing/",
+   "https://isaac2024.online/strategy/",
+   "https://isaac2024.online/strategy/?section=marketing",
+   "https://isaac2024.online/writing/?channel=life-principles"
+  ],
+  "source_files": [
+   {
+    "source": "wp-content/mu-plugins/isaac-site-catalog.php",
+    "after": "36999e2f1e92429637fc7e7b27ab7fe45e9a09dae6c46152bbdbecc47b0da530"
+   },
+   {
+    "source": "membership-assets/article-hub.css",
+    "after": "be0cbeb5ee7fe48432cbdf99599bba6552825fbff5e77482cfe93dec2f8b3b85"
+   },
+   {
+    "source": "membership-assets/article-hub.css.gz",
+    "after": "af9427c6103aa6183ddb1f68deaf81ddd7292a5a71fd5a10734d0a051ded9988"
+   },
+   {
+    "source": "membership-assets/article-list.js",
+    "after": "a06cfed1d89050c3ba4f9a6957fbfb8ed46e4499cd743525c4ae5a14cd8a7e7b"
+   },
+   {
+    "source": "membership-assets/article-list.js.gz",
+    "after": "966211981d76e5bb85ab067899019a37ff1907d8dbd14008b6cfd7728ba27034"
+   }
+  ],
+  "candidate_checks": [
+   "320 no document reload/directory identity/non-target state",
+   "320 search/clear/sort",
+   "320 starter actual tree/pagination",
+   "320 back/forward",
+   "320 keyboard/aria",
+   "390 no document reload/directory identity/non-target state",
+   "390 search/clear/sort",
+   "390 starter actual tree/pagination",
+   "390 back/forward",
+   "390 keyboard/aria",
+   "1440 no document reload/directory identity/non-target state",
+   "1440 search/clear/sort",
+   "1440 starter actual tree/pagination",
+   "1440 back/forward",
+   "1440 keyboard/aria",
+   "slow B then current A preserves last intent",
+   "rapid back/forward with pending scroll/toggle preserves target state",
+   "fetch failure ordinary navigation",
+   "touch/reduced motion",
+   "no JavaScript native navigation"
+  ],
+  "live_checks": [
+   "320 no document reload/directory identity/non-target state",
+   "320 search/clear/sort",
+   "320 starter actual tree/pagination",
+   "320 back/forward",
+   "320 keyboard/aria",
+   "390 no document reload/directory identity/non-target state",
+   "390 search/clear/sort",
+   "390 starter actual tree/pagination",
+   "390 back/forward",
+   "390 keyboard/aria",
+   "1440 no document reload/directory identity/non-target state",
+   "1440 search/clear/sort",
+   "1440 starter actual tree/pagination",
+   "1440 back/forward",
+   "1440 keyboard/aria",
+   "nested FDE/direct URL/back preserves unrelated disclosure",
+   "slow B then current A preserves last intent",
+   "rapid back/forward with pending scroll/toggle preserves target state",
+   "fetch failure ordinary navigation",
+   "touch/reduced motion",
+   "no JavaScript native navigation"
+  ],
+  "live_report_sha256": "0a3e33598a3843cf23010e2ca3c543261a0e041fcdc886931b1c4c6e59971de3",
+  "release_receipt_sha256": "4d067ef9156fb35e08de8264bce1d900c5ca7704711cb7bb75965d144b5f15af",
+  "directory_database_writes": false,
+  "scope": "Actual 320/390/1440 browser listing navigation; no claim of a new real-payment regression.",
+  "stable_visual_checks": [
+   {
+    "url": "https://isaac2024.online/strategy/?group=starter",
+    "busy": null,
+    "animations": 0,
+    "opacity": "1",
+    "width": 390,
+    "overflow": false
+   },
+   {
+    "url": "https://isaac2024.online/strategy/?group=starter",
+    "busy": null,
+    "animations": 0,
+    "opacity": "1",
+    "width": 1440,
+    "overflow": false
+   }
+  ],
+  "fresh_source_report_sha256": "d16d166402aa93ce0971270ea41f238f34bc9f437068e1c48aa00160f5c67e9c"
+ },
+ "skill_sidebar_release": {
+  "version": "1.1.0",
+  "date": "2026-11-24",
+  "native_checks": 24,
+  "candidate_browser_checks": 49,
+  "live_browser_checks": 45,
+  "report": "/workspace/tasks/bnktFW-skill-sidebar/live-verification.json",
+  "boundary": "No actual member login or payment exercise; authorization functions and private payload unchanged. Simulated network delay tests feedback, not server speed."
+ },
+ "scripts": [
+  {
+   "path": "templates/ui/scripts/article-list.js",
+   "sha256": "311d47442933559d49ba4ed94faa40d055b134207e749feabaf86b59dd694e13",
+   "mode": "exact public runtime source snapshot; use original owner once, never duplicate listeners",
+   "source_release": "solid-QEkNjh-directory-depth-20261125T013133Z"
+  },
+  {
+   "path": "templates/ui/admin/document-import.js",
+   "sha256": "57dc5d6eb4fe3bce6d3cb1749497d6c41d68c957a7bccfc3e86badad88c8c2fb",
+   "source_release": "20261125-wp-template"
+  },
+  {
+   "path": "templates/ui/admin/site-manager.js",
+   "sha256": "ba632e650d92696d07a57a6ca332b41bff3273384cbd9d66c2c63aa7fb48b731",
+   "source_release": "20261125-wp-template"
+  }
+ ],
+ "browser_runtime_scope": "Historical runtime samples from their original capture; current directory evidence is directory_depth_release. Do not interpret the old /writing/ snapshot as the active latest module.",
+ "directory_depth_release": {
+  "version": "1.3.0",
+  "date": "2026-11-25",
+  "release": "solid-QEkNjh-directory-depth-20261125T013133Z",
+  "source_files": [
+   {
+    "name": "catalog.php",
+    "dest": "/www/wwwroot/isaac2024.online/wp-content/mu-plugins/isaac-site-catalog.php",
+    "before": "36999e2f1e92429637fc7e7b27ab7fe45e9a09dae6c46152bbdbecc47b0da530",
+    "after": "71c9bd1277bf5417aaa3bfa02dcd3fbc67f2552293ad85e72cd365dd94e17132"
+   },
+   {
+    "name": "article-list.js",
+    "dest": "/www/wwwroot/isaac2024.online/membership-assets/article-list.js",
+    "before": "a06cfed1d89050c3ba4f9a6957fbfb8ed46e4499cd743525c4ae5a14cd8a7e7b",
+    "after": "311d47442933559d49ba4ed94faa40d055b134207e749feabaf86b59dd694e13"
+   },
+   {
+    "name": "article-list.js.gz",
+    "dest": "/www/wwwroot/isaac2024.online/membership-assets/article-list.js.gz",
+    "before": "966211981d76e5bb85ab067899019a37ff1907d8dbd14008b6cfd7728ba27034",
+    "after": "1066f6bc40a242b087471715b715df5eff37805c728b2f0ee53078a60482d32a"
+   },
+   {
+    "name": "article-hub.css",
+    "dest": "/www/wwwroot/isaac2024.online/membership-assets/article-hub.css",
+    "before": "be0cbeb5ee7fe48432cbdf99599bba6552825fbff5e77482cfe93dec2f8b3b85",
+    "after": "dfcae9ff603d67e0e48aaf71e9f697c9de9e791285bbf18855dcacfcec4d1204"
+   },
+   {
+    "name": "article-hub.css.gz",
+    "dest": "/www/wwwroot/isaac2024.online/membership-assets/article-hub.css.gz",
+    "before": "af9427c6103aa6183ddb1f68deaf81ddd7292a5a71fd5a10734d0a051ded9988",
+    "after": "583c75148b9218e9b0799d388254063a3dbaf010bb11e388d3944de7126636c0"
+   },
+   {
+    "name": "reader.php",
+    "dest": "/www/wwwroot/isaac2024.online/wp-content/mu-plugins/original-writing/reader.php",
+    "before": "2ac2ed1b8319e9c555066a7c22aff0aba0d2d7c2fe34ccf9f295382b94416556",
+    "after": "687e1ba6267b55dfa539fbfffe64f0118601f94bf04aa6d6d16fd4e376c07755"
+   }
+  ],
+  "candidate_checks": [
+   "320 real AI22/route3 children and independent topics/single-page no pagination",
+   "320 parent collapse retains child state",
+   "320 life30 SSR/unchanged directory DOM/no latest/no global loader",
+   "320 numeric beginning/moving/end and back/forward/disabled bounds",
+   "320 search resets page/paging preserves query-sort-group",
+   "320 numeric touch widths/no overflow/noninteractive ellipsis",
+   "390 real AI22/route3 children and independent topics/single-page no pagination",
+   "390 parent collapse retains child state",
+   "390 life30 SSR/unchanged directory DOM/no latest/no global loader",
+   "390 numeric beginning/moving/end and back/forward/disabled bounds",
+   "390 search resets page/paging preserves query-sort-group",
+   "390 numeric touch widths/no overflow/noninteractive ellipsis",
+   "1440 real AI22/route3 children and independent topics/single-page no pagination",
+   "1440 parent collapse retains child state",
+   "1440 life30 SSR/unchanged directory DOM/no latest/no global loader",
+   "1440 numeric beginning/moving/end and back/forward/disabled bounds",
+   "1440 search resets page/paging preserves query-sort-group",
+   "1440 numeric touch widths/no overflow/noninteractive ellipsis",
+   "middle numeric window/keyboard page/focus",
+   "topic summary keyboard Space/Enter/ARIA",
+   "touch + reduced motion static/no animations",
+   "N08 slow B then current A summary last intent",
+   "N08 rapid back-forward + pending scroll/toggle history protection",
+   "failed fetch ordinary document fallback",
+   "no JS native disclosure/filter/real article deep link",
+   "public metadata does not preload paid body; native child guest gate"
+  ],
+  "live_checks": [
+   "320 real AI22/route3 children and independent topics/single-page no pagination",
+   "320 parent collapse retains child state",
+   "320 life30 SSR/unchanged directory DOM/no latest/no global loader",
+   "320 numeric beginning/moving/end and back/forward/disabled bounds",
+   "320 search resets page/paging preserves query-sort-group",
+   "320 numeric touch widths/no overflow/noninteractive ellipsis",
+   "390 real AI22/route3 children and independent topics/single-page no pagination",
+   "390 parent collapse retains child state",
+   "390 life30 SSR/unchanged directory DOM/no latest/no global loader",
+   "390 numeric beginning/moving/end and back/forward/disabled bounds",
+   "390 search resets page/paging preserves query-sort-group",
+   "390 numeric touch widths/no overflow/noninteractive ellipsis",
+   "1440 real AI22/route3 children and independent topics/single-page no pagination",
+   "1440 parent collapse retains child state",
+   "1440 life30 SSR/unchanged directory DOM/no latest/no global loader",
+   "1440 numeric beginning/moving/end and back/forward/disabled bounds",
+   "1440 search resets page/paging preserves query-sort-group",
+   "1440 numeric touch widths/no overflow/noninteractive ellipsis",
+   "middle numeric window/keyboard page/focus",
+   "topic summary keyboard Space/Enter/ARIA",
+   "touch + reduced motion static/no animations",
+   "N08 slow B then current A summary last intent",
+   "N08 rapid back-forward + pending scroll/toggle history protection",
+   "failed fetch ordinary document fallback",
+   "no JS native disclosure/filter/real article deep link",
+   "public metadata does not preload paid body; native child guest gate"
+  ],
+  "native_checks": [
+   "All 2999 real public canonical article titles SSR; all 32 originals reachable; no empty or duplicate links",
+   "Every arrow has real children",
+   "Native render_article/gate/footer preserved except back labels; permission owner untouched",
+   "Directory SQL selects metadata only, no post_content",
+   "All 34 real-rendered indexes omit old module/protected body and interactive ellipses",
+   "33 old/new row sequences unchanged across grouping/search/sort/pages"
+  ],
+  "http_checks": [
+   {
+    "path": "/writing/",
+    "status": 302,
+    "location": "https://isaac2024.online/strategy/"
+   },
+   {
+    "path": "/writing/?channel=latest",
+    "status": 302,
+    "location": "https://isaac2024.online/strategy/"
+   },
+   {
+    "path": "/writing/?channel=invalid&q=Agent&sort=top&page=2&group=foundation",
+    "status": 302,
+    "location": "https://isaac2024.online/strategy/?q=Agent&sort=top&page=2&group=foundation"
+   },
+   {
+    "path": "/writing/?q=Agent&sort=latest&page=2",
+    "status": 302,
+    "location": "https://isaac2024.online/strategy/?q=Agent&sort=latest&page=2"
+   },
+   {
+    "path": "/strategy/?group=starter",
+    "status": 200,
+    "bytes": 880664,
+    "metadata_only": true
+   },
+   {
+    "path": "/strategy/?group=foundation&page=15",
+    "status": 200,
+    "bytes": 881953,
+    "metadata_only": true
+   },
+   {
+    "path": "/writing/?channel=life-principles",
+    "status": 200,
+    "bytes": 881885,
+    "metadata_only": true
+   },
+   {
+    "path": "/writing/?channel=marketing-strategy",
+    "status": 200,
+    "bytes": 806081,
+    "metadata_only": true
+   },
+   {
+    "path": "/writing/?channel=enterprise-fde",
+    "status": 200,
+    "bytes": 806055,
+    "metadata_only": true
+   },
+   {
+    "slug": "video-effects-07",
+    "status": 200,
+    "full": true,
+    "canonical_identity_kept": true
+   },
+   {
+    "slug": "video-effects-12",
+    "status": 200,
+    "full": true,
+    "canonical_identity_kept": true
+   },
+   {
+    "slug": "life-map",
+    "status": 200,
+    "full": false,
+    "canonical_identity_kept": true
+   },
+   {
+    "slug": "life-sleep",
+    "status": 200,
+    "full": false,
+    "canonical_identity_kept": true
+   },
+   {
+    "slug": "life-medication-management",
+    "status": 200,
+    "full": false,
+    "canonical_identity_kept": true
+   },
+   {
+    "asset": "article-list.js",
+    "http_encoding": "gzip",
+    "sha256": "311d47442933559d49ba4ed94faa40d055b134207e749feabaf86b59dd694e13"
+   },
+   {
+    "asset": "article-hub.css",
+    "http_encoding": "gzip",
+    "sha256": "dfcae9ff603d67e0e48aaf71e9f697c9de9e791285bbf18855dcacfcec4d1204"
+   }
+  ],
+  "stable_checks": [
+   {
+    "name": "life",
+    "width": 390,
+    "url": "https://isaac2024.online/writing/?channel=life-principles",
+    "busy": false,
+    "opacity": "1",
+    "animations": 0,
+    "overflow": false
+   },
+   {
+    "name": "ai",
+    "width": 390,
+    "url": "https://isaac2024.online/strategy/?group=starter&topic=AI%E4%B8%8E%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80",
+    "busy": false,
+    "opacity": "1",
+    "animations": 0,
+    "overflow": false
+   },
+   {
+    "name": "route",
+    "width": 390,
+    "url": "https://isaac2024.online/strategy/?group=starter&topic=%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E4%B8%8E%E8%AF%BE%E7%A8%8B%E5%85%A5%E5%8F%A3",
+    "busy": false,
+    "opacity": "1",
+    "animations": 0,
+    "overflow": false
+   },
+   {
+    "name": "life",
+    "width": 1440,
+    "url": "https://isaac2024.online/writing/?channel=life-principles",
+    "busy": false,
+    "opacity": "1",
+    "animations": 0,
+    "overflow": false
+   },
+   {
+    "name": "ai",
+    "width": 1440,
+    "url": "https://isaac2024.online/strategy/?group=starter&topic=AI%E4%B8%8E%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80",
+    "busy": false,
+    "opacity": "1",
+    "animations": 0,
+    "overflow": false
+   },
+   {
+    "name": "route",
+    "width": 1440,
+    "url": "https://isaac2024.online/strategy/?group=starter&topic=%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E4%B8%8E%E8%AF%BE%E7%A8%8B%E5%85%A5%E5%8F%A3",
+    "busy": false,
+    "opacity": "1",
+    "animations": 0,
+    "overflow": false
+   }
+  ],
+  "preservation": {
+   "pass": true,
+   "native_records_unchanged": 32,
+   "identity_body_date_terms_level": true,
+   "permission_original_learning_pages_reader_css_unchanged": true
+  },
+  "directory_database_writes": false,
+  "access_scope": "Real permission functions with connection-local temporary entitlement tables. No real user/session/payment/subscription changed; no actual sign-in claimed.",
+  "public_metadata": {
+   "total_titles": 2999,
+   "original_articles_reachable": 32,
+   "snapshot_only": true
+  },
+  "evidence": {
+   "release-result.json": "1d9c99c4fb2c2703e885431111ac1faa0421ccf798d4d1da12157011660bee56",
+   "candidate.json": "929366e0f056f5e93191caa693865d1e6cb73e1768e1e9b7b11f2d14a56b4ebd",
+   "live.json": "327a8e2e35349bc38488cf6b66bfce54859ee59048181429f5080cc2ba673758",
+   "stable.json": "e5eb80aafe60fab2b5bb5b4bb5a708aaf498b221fda78f94f3a7ac73a90df8da",
+   "http-live.json": "900d6d1f3670a8562e60e866aaf1fcf577cec3c365891306c2ca6f8cac7e792b",
+   "preservation.json": "ae7a8825426b320715aad726a9b1e3299cf5fa95a5cebdb1a30550524a2516a6",
+   "live-access.json": "c835ee6a04e455bff7a1d0ebae8259c4a9cd6fc26945bc6827dd6314bbb5dac1",
+   "final-source-sha.json": "3c3de50e3e453453d5371b837383e24659e843fcab5f7588cff615c37128130c"
+  }
+ },
+ "admin_hub": [
+  {
+   "path": "wp-content/mu-plugins/isaac-article-hub.php",
+   "sha256": "f63aae3b5e18a1f0e8733a85f0f0fccf7a85069eb8074e0ffa078c85022c4caa",
+   "source_release": "2.2.0-sync-20261203"
+  },
+  {
+   "path": "wp-content/mu-plugins/article-hub/hub.js",
+   "sha256": "8efb424c6d9293badb2ef1f99ca1fd759908ea8f9d1cc604b781a39709e30975",
+   "source_release": "2.2.0-sync-20261203"
+  },
+  {
+   "path": "wp-content/mu-plugins/article-hub/hub.css",
+   "sha256": "0f672c50ee6753eee3f891ce495e7707eda20486fe7945f16c966ee9837a141d",
+   "source_release": "2.2.0-sync-20261203"
+  },
+  {
+   "path": "wp-content/mu-plugins/isaac-admin-nav.php",
+   "sha256": "b5a0ed5cb691bd847f7202eee73b8001a0a62bfc4d0d3bf0d01e0a1d73fe09a2",
+   "source_release": "2.2.0-sync-20261203"
+  },
+  {
+   "path": "wp-content/mu-plugins/isaac-membership.php",
+   "sha256": "b030669605c77037440acf6d28259f39e652b62f039d09a9d730162ca9dcb0c7",
+   "source_release": "2.2.0-sync-20261203"
+  }
+ ],
+ "drift_note_2_2_0": "2.2.0同步现网hash。与2.1.0基线相比变化的文件：wp-content/mu-plugins/isaac-site-catalog.php（11-25）、wp-content/mu-plugins/original-writing/reader.php（11-25）、wp-content/mu-plugins/isaac-learning-library.php（11-25）、wp-content/mu-plugins/isaac-prompt-skills.php（11-28）、wp-content/mu-plugins/membership/render.php（12-02）、home-assets/experience-20260926-v1/site/index.html（11-25）、wp-content/mu-plugins/membership/pages.php（12-03）。这些变化来自2.1.0之后的其他改站会话，本次只更新指纹，未逐行审查内容；后台文章管理相关5个文件另列admin_hub。"
+}

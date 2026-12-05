@@ -1,0 +1,15 @@
+<main id="main" class="article-hub">
+  {{CURRENT_MOBILE_NAV_HTML}}
+  {{CURRENT_DIRECTORY_HTML}}
+  <div class="article-content" data-catalog-active="{{ACTIVE_CATALOG_ATTR}}">
+    <header class="article-heading"><span>阅读与思考</span><h1 tabindex="-1">{{TITLE_TEXT}}</h1><p>{{INTRO_TEXT}}</p></header>
+    {{CURRENT_MOBILE_FILTERS_HTML}}
+    <section class="article-results" aria-label="文章列表">
+      {{ARTICLE_TOOLBAR_HTML}}
+      <p class="article-meta">{{RESULT_COUNT_TEXT}}</p>
+      {{ARTICLE_ROWS_OR_EMPTY_HTML}}
+      {{PAGINATION_HTML}}
+    </section>
+    <p class="article-sr-only" data-catalog-status role="status" aria-live="polite"></p>
+  </div>
+</main>

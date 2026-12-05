@@ -1,0 +1,32 @@
+/* 设计变量参考（来自 tokens.json 与 1.4.0 现网实测）。
+   说明：这是「换站/新站时一组可替换的参数」的整理，现网页面的 CSS 还没有统一改用这些变量；
+   现网各页样式以 styles/ 目录里的快照为准。需要换风格时，先改这里的值，再逐页把样式指向变量。 */
+:root {
+  /* 色：黑白灰，文章/学习/会员/Skill 区域不出现绿色；首页与项目 Logo 的颜色不在此范围 */
+  --isaac-bg: #000;               /* 目录页、Skill 页背景 */
+  --isaac-bg-reader: #080808;     /* 文章正文页背景 */
+  --isaac-text: #eaeaea;          /* 目录页文字 */
+  --isaac-text-reader: #f1f1f1;   /* 正文页文字 */
+  --isaac-text-muted: #a6a6a6;
+  --isaac-line: #2b2b2b;
+  --isaac-surface: #101010;       /* 搜索框底 */
+  --isaac-surface-line: #353535;  /* 搜索框边 */
+  --isaac-button-bg: #efefef;     /* 权限层主按钮 */
+  --isaac-button-text: #111;
+  /* 字 */
+  --isaac-font: "Isaac Editorial Sans", "Isaac Editorial Han", "Isaac Sans", "PingFang SC", sans-serif;
+  --isaac-font-reader: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --isaac-h1: 44px;               /* 目录页标题（clamp(32px,3.2vw,44px)） */
+  --isaac-row-title: 23px;
+  --isaac-body: 18px;
+  --isaac-body-line: 1.95;
+  /* 版面 */
+  --isaac-page-max: 1320px;
+  --isaac-sidebar: 228px;
+  --isaac-sidebar-gap: 60px;
+  --isaac-article-max: 760px;
+  --isaac-radius-search: 9px;
+  --isaac-radius-gate: 18px;
+  --isaac-bp-mobile: 640px;       /* 正文页手机断点 */
+  --isaac-bp-directory: 820px;    /* 目录页手机断点 */
+}
